@@ -1,0 +1,6 @@
+{
+  "name": "Kuis Ilmu Pengetahuan Alam",
+  "description": "Edukasi sains interaktif dengan kuis, flashcard, dan simulasi laboratorium mini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
